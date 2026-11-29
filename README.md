@@ -31,7 +31,7 @@
 
 ### 🐋 DeepSeek Harness (dsh)
 
-> [**DeepSeek Harness fnOS)**](https://github.com/techysy/deepseek-harness-fnos) — DeepSeek官方 Agent 浏览器 UI 的 fnOS 应用
+> [**DeepSeek Harness (fnOS)**](https://github.com/techysy/deepseek-harness-fnos) — DeepSeek 官方 Agent 浏览器 UI 的 fnOS 应用
 >
 > 本地常驻服务 · DeepSeek 官方 Agent 浏览器界面 · 插件化设计 · 局域网 + FN Connect 远程访问
 >
@@ -77,6 +77,14 @@
 > [![npm](https://img.shields.io/npm/v/@techysy/cardsheet?label=npm&color=CB3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/@techysy/cardsheet)
 > [![CI](https://img.shields.io/github/actions/workflow/status/techysy/CardSheet/ci.yml?branch=main&label=CI)](https://github.com/techysy/CardSheet/actions/workflows/ci.yml)
 > [![Stars](https://img.shields.io/github/stars/techysy/CardSheet?label=Stars&color=FFD700&logo=github)](https://github.com/techysy/CardSheet)
+### ✂️ FilmCut
+
+> [**FilmCut**](https://github.com/techysy/filmcut) — 胶片 / 拍立得 / 宝丽来扫描件裁剪：白底自动检测相纸 · 自动摆正 · 按相纸方案固定分辨率输出
+>
+> 与 [ImgMark](https://github.com/techysy/imgmark) 同架构：Node + Express + sharp 本机 HTTP 服务 + 浏览器 UI + CLI · 一纸多张分别剪出 · 裁剪结果直接进 ImgMark 加水印
+>
+> [![Tag](https://img.shields.io/github/v/tag/techysy/filmcut?label=Tag&color=2463eb)](https://github.com/techysy/filmcut/tags)
+> [![Stars](https://img.shields.io/github/stars/techysy/filmcut?label=Stars&color=FFD700&logo=github)](https://github.com/techysy/filmcut)
 
 | 项目 | 版本 | 说明 |
 |------|------|------|
@@ -91,8 +99,11 @@
 | [**Hugo Blog**](https://github.com/techysy/hugo-blog-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/hugo-blog-fnos) | Hugo 静态博客 · 常驻渲染 · 管理面板 |
 | [**Mihomo Core**](https://github.com/techysy/mihomo-core-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/mihomo-core-fnos) | Mihomo 内核 fnOS 应用 |
 | [**MetaCubeXD**](https://github.com/techysy/metacubexd-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/metacubexd-fnos) | Mihomo Dashboard |
+| [**OpenClaw fnOS**](https://github.com/techysy/openclaw-fnos) | ![Tag](https://img.shields.io/github/v/tag/techysy/openclaw-fnos) | OpenClaw fnOS 集成与排障实践 · 自研管理面板 · schema 自动迁移 · 设备授权 · 分组式模型选择器 |
+| [**MiMo Code TUI**](https://github.com/techysy/mimocode-fnos) | ![Tag](https://img.shields.io/github/v/tag/techysy/mimocode-fnos) | 小米 MiMo Code TUI 的 fnOS 封装（上游 XiaomiMiMo/MiMo-Code） |
+| [**OpenCode TUI**](https://github.com/techysy/opencode-fnos) | ![Tag](https://img.shields.io/github/v/tag/techysy/opencode-fnos) | OpenCode TUI 飞牛版 · 架构参考 mimocode-fnos |
 
-### 📢 飞书消息卡片
+### 📢 消息卡片（飞书 / Telegram）
 
 | 项目 | 版本 | 说明 |
 |------|------|------|
@@ -100,6 +111,8 @@
 | [**claw-fry-cards**](https://github.com/techysy/claw-fry-cards) | ![Release](https://img.shields.io/github/v/release/techysy/claw-fry-cards) | 🍤 OpenClaw **飞书通道插件** — 替代官方停更通道，CardKit v2.0 流式卡片 · 打字机效果 · 可排序指标面板 |
 | [**zcode-feishu-bridge**](https://github.com/techysy/zcode-feishu-bridge) | ![Release](https://img.shields.io/github/v/release/techysy/zcode-feishu-bridge) | 🌉 ZCode **单向实况桥** — 只读 rollout 推送进度 |
 | [**feige-fry-cards**](https://github.com/techysy/feige-fry-cards) | ![Release](https://img.shields.io/github/v/release/techysy/feige-fry-cards) | 🕊️ **跨 agent 战报插件** — 会话收尾摘要卡直发群（ZCode / Claude Code / Codex · 4 渠道 · 群路由 · WebUI 设置页） |
+| [**hermes-tg-fry**](https://github.com/techysy/hermes-tg-fry) | — | 🍤 Hermes **Telegram 通道插件** — 卡片渲染 · AST 排版 · 4096 上限智能分页 · 流式打字机 |
+| [**claw-tg-fry**](https://github.com/techysy/claw-tg-fry) | — | 🦞 OpenClaw **Telegram 通道插件** — 流式交互卡片 · 节流打字机推送 |
 
 > 🔖 官方 openclaw-lark 已停更于 2026-07-16，未适配 OpenClaw 2.0；claw-fry-cards 是替代方案（前身 claw-lark-cards 已并入并废弃）。当前 `main` 为唯一维护线，v1.0.0 标签仅为历史降级保留。
 
@@ -107,7 +120,7 @@
 
 | 项目 | 版本 | 说明 |
 |------|------|------|
-| [**hermes-skills**](https://github.com/techysy/yangyu-hermes-skills) | ![Release](https://img.shields.io/github/v/release/techysy/yangyu-hermes-skills) | 🐟 Hermes Agent 技能集合（16 个技能：Git 生命周期、飞书、TTS/STT、代理、成本管理等） |
+| [**yangyu-hermes-skills**](https://github.com/techysy/yangyu-hermes-skills) | ![Release](https://img.shields.io/github/v/release/techysy/yangyu-hermes-skills) | 🐟 Hermes Agent 技能集合（16 个技能：Git 生命周期、飞书、TTS/STT、代理、成本管理等） |
 | [**fnos-app-dev-skill**](https://github.com/techysy/fnos-app-dev-skill) | — | 🐂 fnOS 应用开发踩坑 skill（44 篇 reference · AI Agent 可加载） |
 | [**hermes-core-fnos**](https://github.com/techysy/hermes-core-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/hermes-core-fnos) | Hermes Agent 本地内核 fnOS 应用（v1 · 已被 [hermes-core-fnos-v2](https://github.com/techysy/hermes-core-fnos-v2) 接替） |
 | [**hermes-webui-fnos**](https://github.com/techysy/hermes-webui-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/hermes-webui-fnos) | Hermes WebUI fnOS 封装（已归档） |
@@ -126,6 +139,7 @@
 
 - [**inspection-visualizer**](https://github.com/techysy/inspection-visualizer) — OCR 巡检记录管理
 - [**film-price-tracker**](https://github.com/techysy/film-price-tracker) — 🎞️ 胶卷价格追踪（OCR 截图识别 + 趋势图）
+- [**fryRouter**](https://github.com/techysy/fry-router) — 本地 AI 路由网关 · OpenAI 兼容单端点 · 多供应商路由 / 降级 / 代理 / 用量分析
 - [**navi-bookmarks-chrome**](https://github.com/techysy/navi-bookmarks-chrome) — 运维书签导航
 - [**techysy.github.io**](https://github.com/techysy/techysy.github.io) — Jekyll 静态博客
 
