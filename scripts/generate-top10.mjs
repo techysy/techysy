@@ -74,7 +74,7 @@ function cumulativeSeries(timestamps) {
 
 // ---- data collection ----
 async function collect() {
-  const repos = (await api(`/users/${OWNER}/repos?type=owner&sort=pushed`)).filter((r) => !r.private);
+  const repos = (await api(`/users/${OWNER}/repos?type=owner&sort=pushed`)).filter((r) => !r.private && !r.archived);
   console.log(`${repos.length} public repos`);
 
   const starRows = [];

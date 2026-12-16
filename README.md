@@ -54,19 +54,6 @@
 > [![platform](https://img.shields.io/badge/platform-fnOS%20%7C%20Windows%20%7C%20macOS-lightgrey)](https://github.com/techysy/imgmark/releases)
 > [![Stars](https://img.shields.io/github/stars/techysy/imgmark?label=Stars&color=FFD700&logo=github)](https://github.com/techysy/imgmark)
 
-### 🔬 SpektraLab for fnOS
-
-> [**SpektraLab for fnOS**](https://github.com/techysy/spektralab-fnos) — 把 SpektraLab 胶片暗房引擎装成飞牛 fnOS 原生应用：RAW 进、胶片模拟 + 放大印相出，核显加速，浏览器直接用
->
-> 无 Docker · 核显直通 Mesa ANV（Intel UHD 730 实测）· 无核显自动回退 lavapipe · fnOS 统一网关窗口（NAS 登录态 + 逐用户 ACL）· 授权目录语义路径转换 · sidecar 参数随照片保存、重开即还原 · 渲染三档 live / preview / full，进度经 SSE 实时推送 · 独立 Docker 镜像（非 fnOS 场景）
->
-> [![Release](https://img.shields.io/github/v/release/techysy/spektralab-fnos?label=%E7%89%88%E6%9C%AC&color=2563eb)](https://github.com/techysy/spektralab-fnos/releases/latest)
-> [![Downloads](https://img.shields.io/github/downloads/techysy/spektralab-fnos/total?label=%E4%B8%8B%E8%BD%BD&color=16a34a)](https://github.com/techysy/spektralab-fnos/releases)
-> [![Platform](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-%E9%A3%9E%E7%89%9B%20fnOS%20%28x86%29-6b7280)](https://github.com/techysy/spektralab-fnos/releases)
-> [![Upstream](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8-SpektraLab-4d6bfe)](https://github.com/JamesQiu2005/SpektraLab)
-> [![Vulkan](https://img.shields.io/badge/%E6%B8%B2%E6%9F%93-Vulkan%20%28ANV%20%7C%20lavapipe%29-a91e4e)](https://github.com/techysy/spektralab-fnos)
-> [![Stars](https://img.shields.io/github/stars/techysy/spektralab-fnos?label=Stars&color=FFD700&logo=github)](https://github.com/techysy/spektralab-fnos)
-
 ### 🧩 CardSheet
 
 > [**CardSheet**](https://github.com/techysy/CardSheet) — 图片拼版打印：把若干图片拼成一张可打印的大图，打印后按格裁切
@@ -97,7 +84,7 @@
 | [**9Router fnOS**](https://github.com/techysy/9router-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/9router-fnos) | 9Router（FREE AI Router）原生版 fnOS 应用 · 10Router 同源上游 |
 | [**Hermes Agent**](https://github.com/techysy/hermes-dashboard-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/hermes-dashboard-fnos) | Hermes 控制台快捷入口 · 可配置目标仪表盘 |
 | [**Hugo Blog**](https://github.com/techysy/hugo-blog-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/hugo-blog-fnos) | Hugo 静态博客 · 常驻渲染 · 管理面板 |
-| [**Mihomo Core**](https://github.com/techysy/mihomo-core-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/mihomo-core-fnos) | Mihomo 内核 fnOS 应用 |
+| [**Mihomo Core**](https://github.com/techysy/mihomo-core) | ![Release](https://img.shields.io/github/v/release/techysy/mihomo-core) | 全平台 Mihomo（Clash Meta）内核管理器 · 系统托盘 + Web 状态页 · Windows / macOS / Linux / Docker / fnOS |
 | [**MetaCubeXD**](https://github.com/techysy/metacubexd-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/metacubexd-fnos) | Mihomo Dashboard |
 | [**OpenClaw fnOS**](https://github.com/techysy/openclaw-fnos) | ![Tag](https://img.shields.io/github/v/tag/techysy/openclaw-fnos) | OpenClaw fnOS 集成与排障实践 · 自研管理面板 · schema 自动迁移 · 设备授权 · 分组式模型选择器 |
 | [**MiMo Code TUI**](https://github.com/techysy/mimocode-fnos) | ![Tag](https://img.shields.io/github/v/tag/techysy/mimocode-fnos) | 小米 MiMo Code TUI 的 fnOS 封装（上游 XiaomiMiMo/MiMo-Code） |
@@ -114,7 +101,7 @@
 | [**hermes-tg-fry**](https://github.com/techysy/hermes-tg-fry) | — | 🍤 Hermes **Telegram 通道插件** — 卡片渲染 · AST 排版 · 4096 上限智能分页 · 流式打字机 |
 | [**claw-tg-fry**](https://github.com/techysy/claw-tg-fry) | — | 🦞 OpenClaw **Telegram 通道插件** — 流式交互卡片 · 节流打字机推送 |
 
-> 🔖 官方 openclaw-lark 已停更于 2026-07-16，未适配 OpenClaw 2.0；claw-fry-cards 是替代方案（前身 claw-lark-cards 已并入并废弃）。当前 `main` 为唯一维护线，v1.0.0 标签仅为历史降级保留。
+> 🔖 官方 openclaw-lark 已停更于 2026-07-16，未适配 OpenClaw 2.0；claw-fry-cards 是替代方案（前身 [claw-lark-cards](https://github.com/techysy/claw-lark-cards) 已并入、归档并废弃）。当前 `main` 为唯一维护线，v1.0.0 标签仅为历史降级保留。
 
 ### 🤖 技能 & 工具
 
@@ -123,7 +110,6 @@
 | [**yangyu-hermes-skills**](https://github.com/techysy/yangyu-hermes-skills) | ![Release](https://img.shields.io/github/v/release/techysy/yangyu-hermes-skills) | 🐟 Hermes Agent 技能集合（16 个技能：Git 生命周期、飞书、TTS/STT、代理、成本管理等） |
 | [**fnos-app-dev-skill**](https://github.com/techysy/fnos-app-dev-skill) | — | 🐂 fnOS 应用开发踩坑 skill（44 篇 reference · AI Agent 可加载） |
 | [**hermes-core-fnos**](https://github.com/techysy/hermes-core-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/hermes-core-fnos) | Hermes Agent 本地内核 fnOS 应用（v1 · 已被 [hermes-core-fnos-v2](https://github.com/techysy/hermes-core-fnos-v2) 接替） |
-| [**hermes-webui-fnos**](https://github.com/techysy/hermes-webui-fnos) | ![Release](https://img.shields.io/github/v/release/techysy/hermes-webui-fnos) | Hermes WebUI fnOS 封装（已归档） |
 
 ### 🚴 骑行 & 户外
 
